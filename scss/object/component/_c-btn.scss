@@ -10,14 +10,15 @@
 .c-btn {
     color: $font-color2; 
     background-color: $main-color;
+    border: $main-color solid;
+    font-weight: 600;
     display: flex;
     justify-content: center;
     align-items: center;
     cursor: pointer;
-    transition: .3s;
+    transition: all 0.3s ease;
     &:hover {
      color: $main-color;
-     border: $main-color solid;
      background-color: $font-color2;
      }
  }

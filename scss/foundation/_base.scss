@@ -57,10 +57,12 @@ html {
   
   a {
     text-decoration: none;
+    cursor: pointer;
   }
   
   img {
     width: 100%;
+    height: auto;
     display: block;
   }
   
